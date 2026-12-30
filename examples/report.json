@@ -1,0 +1,12 @@
+{
+  "reference_date": "2026-12-30",
+  "total": 4,
+  "counts": {"expired": 0, "within_7_days": 0, "within_30_days": 1, "safe": 1, "unknown": 2},
+  "due_this_week": [],
+  "assets": [
+    {"name": "OpenAI API 赠送额度", "kind": "API 额度", "due": "2027-01-28", "days_remaining": 29, "urgency": "within_30_days", "amount": "$94.00", "note": "ChatGPT Pro 赠送额度，不用就清零"},
+    {"name": "腾讯云东京轻量服务器", "kind": "云服务器", "due": "2027-02-06", "days_remaining": 38, "urgency": "safe", "amount": "无限流量 / 峰值 200Mbps", "note": "锐驰型，自动续费已关"},
+    {"name": "MoonBit 12 月赛", "kind": "竞赛", "due": null, "days_remaining": null, "urgency": "unknown", "amount": "300 Token + 500 元现金", "note": "报名/验收截止以官方通知为准"},
+    {"name": "Azure 免费服务器", "kind": "云服务器", "due": null, "days_remaining": null, "urgency": "unknown", "amount": "免费额度", "note": "流量已不够用，服务可能中断"}
+  ]
+}

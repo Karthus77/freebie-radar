@@ -1,0 +1,6 @@
+import {
+  "Karthus77/freebie-radar" @lib,
+  "moonbitlang/core/env",
+}
+
+pkgtype(kind: "executable")

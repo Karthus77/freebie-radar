@@ -1,0 +1,13 @@
+# MoonBit build outputs
+_build/
+target/
+
+# MoonBit package cache
+.mooncakes/
+
+# Editor / OS
+.DS_Store
+*.swp
+
+# Generated MoonBit interface files
+*.mbti
